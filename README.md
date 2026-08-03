@@ -66,8 +66,13 @@ Power BI Desktop'ta aşağıdaki **7 chart**'ı içeren tek bir dashboard yap:
 - Outlier'lar (en çok harcayan) göze çarpsın
 
 ### 6. **Funnel Chart** — Müşteri Tipi Hunisi
-- Aşamalar: Tüm sipariş → Misafir → Üye → Üye + Premium kategoriler
-- Üyelerin daha çok harcadığını göster
+- Aşamalar: Tüm siparişler → Misafir → Üye
+- En pratik kurulum: Category → `Musteri_Tipi`, Values → SUM(Toplam_Tutar).
+  "Tüm siparişler" kademesini yanına bir Card ile toplam ciro olarak koyabilirsin
+- Üye ve Misafir harcamalarını karşılaştır, **çıkan sonucu yorumla**: üyeler %10
+  indirim alıyor — bu farkı nasıl etkilemiş?
+- *(Bonus)* 4. aşama ekle: Üye + premium kategoriler (birim fiyatı en yüksek
+  2 kategori: Pasta ve Kek). "Premium" ayrı bir sütun değil, senin koyacağın bir filtre
 
 ### 7. **KPI Card'lar** — 3 Önemli Metrik
 - **Toplam Ciro 2025**: SUM(Toplam_Tutar) where Tarih in 2025
