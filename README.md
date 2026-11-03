@@ -99,7 +99,7 @@ Power BI Desktop'a yükleme:
 
 1. **Dashboard'u tek sayfada topla** — 7 chart yan yana sığsın
 2. **Tüm dashboard'un ekran görüntüsünü al** (full screen, 1080p+)
-3. **Pumble'a gönder** → kanal: `#proje-teslim`
+3. **Pumble'dan Burak Alparslan'a özel mesaj (DM) olarak gönder**
 4. Mesaj formatı:
    ```
    DS-25 Submission
